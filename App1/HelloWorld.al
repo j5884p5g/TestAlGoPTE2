@@ -3,6 +3,7 @@
 // AL snippets start with t*, like tpageext - give them a try and happy coding!
 
 pageextension 50000 CustomerListExt extends "Customer List"
+// Trigger change
 {
     trigger OnOpenPage();
     begin
